@@ -1,6 +1,13 @@
 name: Refresh profile SVGs
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - scripts/generate_svgs.py
+      - .github/workflows/update-readme.yml
   schedule:
     - cron: "17 6 * * *"
   workflow_dispatch:
