@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
+  <title id="title">Project signal</title>
+  <desc id="desc">An animated line connects ArenaFlow, an IPL ticket companion, and HandVora, a sign-language detection glove project.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#1b2b42"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#53e0ce"/>
+      <stop offset="1" stop-color="#839fff"/>
+    </linearGradient>
+    <style>
+      .flow { stroke-dasharray: 7 11; animation: flow 12s linear infinite; }
+      .pulse { animation: pulse 2.8s ease-in-out infinite alternate; }
+      @keyframes flow { to { stroke-dashoffset: -180; } }
+      @keyframes pulse { from { opacity: .45; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .flow, .pulse { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1000" height="190" rx="18" fill="url(#bg)" stroke="#2d3b4e"/>
+  <text x="34" y="44" fill="#96a9c1" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">PROJECT SIGNAL</text>
+  <path d="M150 111H850" fill="none" stroke="#394b61" stroke-width="3"/>
+  <path class="flow" d="M150 111H850" fill="none" stroke="url(#line)" stroke-width="3"/>
+  <g class="pulse">
+    <circle cx="190" cy="111" r="12" fill="#53e0ce"/>
+    <circle cx="810" cy="111" r="12" fill="#839fff"/>
+  </g>
+  <text x="190" y="151" text-anchor="middle" fill="#f2f6fb" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">ArenaFlow</text>
+  <text x="190" y="172" text-anchor="middle" fill="#aebed0" font-family="Segoe UI,Arial,sans-serif" font-size="12">Digital ticket companion</text>
+  <text x="810" y="151" text-anchor="middle" fill="#f2f6fb" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">HandVora</text>
+  <text x="810" y="172" text-anchor="middle" fill="#aebed0" font-family="Segoe UI,Arial,sans-serif" font-size="12">Sign-language detection glove</text>
+</svg>

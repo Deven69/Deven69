@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+  <title id="title">Deven Dhule — Aspiring Software Developer</title>
+  <desc id="desc">Computer Science Engineering student interested in software, cloud infrastructure, and hardware-software projects.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4f8fc"/>
+      <stop offset="1" stop-color="#e6eef8"/>
+    </linearGradient>
+    <linearGradient id="wire" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#087e72"/>
+      <stop offset="1" stop-color="#345cb3"/>
+    </linearGradient>
+    <style>
+      .scan { animation: scan 5s ease-in-out infinite alternate; }
+      .node { animation: node 3.2s ease-in-out infinite alternate; }
+      .trace { stroke-dasharray: 8 12; animation: trace 14s linear infinite; }
+      @keyframes scan { from { transform: translateX(0); opacity: .2; } to { transform: translateX(820px); opacity: .75; } }
+      @keyframes node { from { opacity: .45; } to { opacity: 1; } }
+      @keyframes trace { to { stroke-dashoffset: -200; } }
+      @media (prefers-reduced-motion: reduce) { .scan, .node, .trace { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="310" rx="22" fill="url(#bg)"/>
+  <path d="M68 236H1130" stroke="#c7d4e2" stroke-width="2"/>
+  <path d="M68 236H1130" class="trace" fill="none" stroke="url(#wire)" stroke-width="2" opacity=".8"/>
+  <rect class="scan" x="70" y="52" width="2" height="188" fill="#087e72"/>
+  <text x="78" y="82" fill="#52657b" font-family="Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="3">DEVEN DHULE · DEVEN69</text>
+  <text x="76" y="150" fill="#172536" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700">Aspiring Software Developer</text>
+  <text x="80" y="190" fill="#43586e" font-family="Segoe UI,Arial,sans-serif" font-size="20">Software · Cloud &amp; DevOps · Hardware + accessibility</text>
+  <g class="node" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="1">
+    <circle cx="142" cy="236" r="7" fill="#087e72"/>
+    <text x="142" y="271" text-anchor="middle" fill="#43586e">SOFTWARE</text>
+    <circle cx="595" cy="236" r="7" fill="#2283b2"/>
+    <text x="595" y="271" text-anchor="middle" fill="#43586e">CLOUD</text>
+    <circle cx="1047" cy="236" r="7" fill="#345cb3"/>
+    <text x="1047" y="271" text-anchor="middle" fill="#43586e">ACCESSIBILITY</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+  <title id="title">Thanks for stopping by</title>
+  <desc id="desc">A closing card for Deven Dhule's GitHub profile.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#101827"/>
+      <stop offset="1" stop-color="#1b2b42"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#53e0ce" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#53e0ce"/>
+      <stop offset="1" stop-color="#839fff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .beam { animation: sweep 6s ease-in-out infinite; }
+      .dot { animation: blink 1.8s steps(2, end) infinite; }
+      @keyframes sweep { from { transform: translateX(-600px); } to { transform: translateX(1200px); } }
+      @keyframes blink { 50% { opacity: .25; } }
+      @media (prefers-reduced-motion: reduce) { .beam, .dot { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="150" rx="18" fill="url(#bg)"/>
+  <rect class="beam" x="0" y="0" width="600" height="150" fill="url(#beam)" opacity=".2"/>
+  <text x="600" y="78" text-anchor="middle" fill="#f3f6fb" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="600">Thanks for stopping by.</text>
+  <text x="600" y="111" text-anchor="middle" fill="#8fa3b8" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="2">DEVEN DHULE · DEVEN69</text>
+  <rect class="dot" x="1114" y="72" width="8" height="8" fill="#53e0ce"/>
+</svg>
